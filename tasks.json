@@ -1,0 +1,12 @@
+[
+    {
+        "title": "Study Python",
+        "description": "Finish basics",
+        "priority": "High"
+    },
+    {
+        "title": "Do Homework",
+        "description": "Math Chapter",
+        "priority": "Low"
+    }
+]
